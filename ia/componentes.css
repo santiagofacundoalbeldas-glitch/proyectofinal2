@@ -1,0 +1,27 @@
+/* Ajustes sobre el Carousel */
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carousel-caption {
+  background-color: rgba(27, 38, 59, 0.75);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+/* Ajustes sobre las Cards */
+.card {
+  border: 1px solid #dee2e6;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}

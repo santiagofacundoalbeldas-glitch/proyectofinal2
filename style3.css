@@ -1,0 +1,17 @@
+body{
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.contenedor2{
+    display: flex;
+}
+.card{
+    margin-left: 3%;
+}
+.nose{
+    display: flex;
+}
+.argentina{
+    display: flex;
+}

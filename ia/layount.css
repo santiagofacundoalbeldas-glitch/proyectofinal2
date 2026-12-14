@@ -1,0 +1,18 @@
+.seccion-principal {
+  padding: 40px 0;
+}
+
+.banner-intro {
+  background-color: #e9ecef;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+footer {
+  background-color: var(--color-oscuro);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+}

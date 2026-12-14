@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impresión 3D - Tecnologías</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="ia/layount.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mundo 3D</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tecnologias.html">Tecnologías</a></li>
+          <li class="nav-item"><a class="nav-link" href="materiales.html">Materiales</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container seccion-principal">
+    <h1 class="mb-4">Principales Tecnologías de Impresión 3D</h1>
+
+    <!-- COMPONENTE 3: CARDS EN GRILLA DE BOOTSTRAP -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="../imagen/fdm.webp" class="card-img-top" alt="Impresora FDM">
+          <div class="card-body">
+            <h5 class="card-title">FDM (Modelado por Deposición Fundida)</h5>
+            <p class="card-text">Funde un filamento termoplástico a través de una boquilla caliente y lo deposita capa por capa. Es la más accesible y utilizada.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="../imagen/resina.webp" class="card-img-top" alt="Impresora SLA">
+          <div class="card-body">
+            <h5 class="card-title">SLA (Estereolitografía)</h5>
+            <p class="card-text">Utiliza luz ultravioleta para solidificar resina líquida fotosensible. Logra un nivel de detalle muy superior al FDM.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="../imagen/sls.webp" class="card-img-top" alt="Impresora SLS">
+          <div class="card-body">
+            <h5 class="card-title">SLS (Sinterizado Selectivo por Láser)</h5>
+            <p class="card-text">Emplea un láser de alta potencia para fusionar pequeñas partículas de polvo (generalmente nylon) formando piezas muy resistentes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

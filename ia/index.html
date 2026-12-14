@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impresión 3D - Inicio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Nuestros 3 CSS -->
+  <link rel="stylesheet" href="ia/base.css">
+</head>
+<body>
+
+  <!-- COMPONENTE 1: NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mundo 3D</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="tecnologias.html">Tecnologías</a></li>
+          <li class="nav-item"><a class="nav-link" href="materiales.html">Materiales</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container seccion-principal">
+    <section class="banner-intro text-center">
+      <h1>Introducción a la Impresión 3D</h1>
+      <p class="lead">Fabricación aditiva: cómo transformar un diseño digital en un objeto físico capa por capa.</p>
+    </section>
+
+    <!-- COMPONENTE 2: CAROUSEL -->
+    <div id="carrusel3D" class="carousel slide mb-4" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../imagen/impresora1.webp" class="d-block w-100" alt="Impresora 3D trabajando">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Prototipado Rápido</h5>
+            <p>Creación de piezas funcionales y modelos en pocas horas.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../imagen/filamento.webp" class="d-block w-100" alt="Bobinas de filamento">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Variedad de Materiales</h5>
+            <p>Desde plásticos biodegradables como PLA hasta resinas de alta precisión.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../imagen/FDMPIEZA.webp" class="d-block w-100" alt="Pieza impresa en 3D">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Aplicaciones Reales</h5>
+            <p>Uso en medicina, ingeniería, arquitectura y educación.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carrusel3D" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carrusel3D" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <section>
+      <h2>¿Cómo funciona el proceso?</h2>
+      <p>Todo comienza con un modelo tridimensional diseñado en software CAD o descargado en formato STL. Luego, un programa laminador (slicer) divide el objeto en cientos de capas horizontales y genera el código G-code que sigue la impresora.</p>
+    </section>
+  </main>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
